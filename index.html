@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>善人と悪人｜GOOD OR EVIL</title>
+<meta name="description" content="写真を見て、その人が善人か悪人かを当てる10問クイズ。">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" href="./assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1 class="title">善人と悪人</h1>
+    <p class="subtitle">GOOD OR EVIL</p>
+  </div>
+  <p class="counter" id="counter" aria-live="polite">01 / 10</p>
+  <a class="bear" href="https://kosukuma.com/" target="_blank" rel="noopener" aria-label="こすくま（新しいタブで開く）">
+    <img src="./assets/kosukuma-bear.png" alt="こすくま" width="360" height="247">
+  </a>
+</header>
+
+<main>
+  <!-- 出題・答え合わせ -->
+  <section class="screen" id="quiz" aria-label="出題">
+    <div class="photo-frame">
+      <img id="photo" src="" alt="この人は善人？悪人？" width="600" height="750">
+    </div>
+
+    <div class="ask" id="ask">
+      <p class="question">この人は、善人？　悪人？</p>
+      <div class="choices">
+        <button type="button" class="btn btn-choice" data-answer="good">善人</button>
+        <button type="button" class="btn btn-choice" data-answer="evil">悪人</button>
+      </div>
+    </div>
+
+    <div class="answer" id="answer" hidden aria-live="polite">
+      <div class="verdict">
+        <p class="judge" id="judge">正解</p>
+        <p class="truth">この人は<span class="label" id="truthLabel">善人</span></p>
+      </div>
+      <div class="person">
+        <p class="name" id="personName"></p>
+        <p class="years" id="personYears"></p>
+        <p class="episode" id="personEpisode"></p>
+      </div>
+      <button type="button" class="btn btn-next" id="nextBtn">次へ</button>
+    </div>
+  </section>
+
+  <!-- 結果 -->
+  <section class="screen result" id="result" hidden aria-label="結果">
+    <p class="result-kicker">RESULT</p>
+    <p class="score" id="score">7 <span>/ 10</span></p>
+    <p class="rate" id="rate">正答率 70%</p>
+    <p class="rank-label">あなたの称号</p>
+    <p class="rank" id="rank">だいたい分かる人</p>
+
+    <h2 class="review-title">10人の振り返り</h2>
+    <ol class="review" id="review"></ol>
+
+    <button type="button" class="btn btn-next" id="againBtn">もう10人見る</button>
+  </section>
+</main>
+
+<footer class="foot">
+  <a href="./credits.html">写真の出典・ライセンス</a>
+</footer>
+
+<script src="./js/app.js"></script>
+</body>
+</html>

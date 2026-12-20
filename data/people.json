@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "g01",
+  "type": "good",
+  "name": "石井十次",
+  "nameEn": "Juji Ishii",
+  "birth": 1865,
+  "death": 1914,
+  "episode": "岡山孤児院を創設し、生涯で千人を超える孤児を育てた。「児童福祉の父」と呼ばれる。",
+  "photo": "./photos/g01.jpg",
+  "source": {
+   "file": "Ishii Juji.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Ishii_Juji.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "g02",
+  "type": "good",
+  "name": "石井亮一",
+  "nameEn": "Ryoichi Ishii",
+  "birth": 1867,
+  "death": 1937,
+  "episode": "滝乃川学園を創設し、日本の知的障害児者の教育と福祉の礎を築いた。",
+  "photo": "./photos/g02.jpg",
+  "source": {
+   "file": "Ishii-Ryouichi.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Ishii-Ryouichi.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "不明"
+  }
+ },
+ {
+  "id": "g03",
+  "type": "good",
+  "name": "留岡幸助",
+  "nameEn": "Kosuke Tomeoka",
+  "birth": 1864,
+  "death": 1934,
+  "episode": "家庭学校を創り、非行少年を家庭的な環境で立ち直らせる教育を実践した。",
+  "photo": "./photos/g03.jpg",
+  "source": {
+   "file": "Tomeoka Kosuke1.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Tomeoka_Kosuke1.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "g04",
+  "type": "good",
+  "name": "安達憲忠",
+  "nameEn": "Noritada Adachi",
+  "birth": 1857,
+  "death": 1930,
+  "episode": "東京市養育院の幹事として、困窮者や孤児の救済に尽くした社会事業家。",
+  "photo": "./photos/g04.jpg",
+  "source": {
+   "file": "Adachi Noritada.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Adachi_Noritada.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "東京市養育院"
+  }
+ },
+ {
+  "id": "g05",
+  "type": "good",
+  "name": "山室軍平",
+  "nameEn": "Gunpei Yamamuro",
+  "birth": 1872,
+  "death": 1940,
+  "episode": "救世軍の士官として貧しい人々の救済に努め、廃娼運動にも取り組んだ。",
+  "photo": "./photos/g05.jpg",
+  "source": {
+   "file": "Yamamuro Gunpei in1932.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Yamamuro_Gunpei_in1932.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "g06",
+  "type": "good",
+  "name": "吉岡彌生",
+  "nameEn": "Yayoi Yoshioka",
+  "birth": 1871,
+  "death": 1959,
+  "episode": "東京女医学校（現・東京女子医科大学）を創立し、女性医師の育成に生涯をささげた。",
+  "photo": "./photos/g06.jpg",
+  "source": {
+   "file": "Yosioka Yayoi 1941.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Yosioka_Yayoi_1941.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "g07",
+  "type": "good",
+  "name": "荻野吟子",
+  "nameEn": "Ginko Ogino",
+  "birth": 1851,
+  "death": 1913,
+  "episode": "日本で初めて国家資格を得た女性医師。女性が医師になる道を切り開いた。",
+  "photo": "./photos/g07.jpg",
+  "source": {
+   "file": "Ogino Ginko.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Ogino_Ginko.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "g08",
+  "type": "good",
+  "name": "大原孫三郎",
+  "nameEn": "Magosaburo Ohara",
+  "birth": 1880,
+  "death": 1943,
+  "episode": "実業家として病院や研究所、美術館を設立し、社会事業や労働者の福祉に力を注いだ。",
+  "photo": "./photos/g08.jpg",
+  "source": {
+   "file": "Magosaburo Ohara.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Magosaburo_Ohara.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "g09",
+  "type": "good",
+  "name": "成瀬仁蔵",
+  "nameEn": "Jinzo Naruse",
+  "birth": 1858,
+  "death": 1919,
+  "episode": "日本女子大学校を創立し、日本の女子高等教育の道を開いた教育者。",
+  "photo": "./photos/g09.jpg",
+  "source": {
+   "file": "Jinzo Naruse.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:Jinzo_Naruse.JPG",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "g10",
+  "type": "good",
+  "name": "相馬愛蔵",
+  "nameEn": "Aizo Soma",
+  "birth": 1870,
+  "death": 1954,
+  "episode": "新宿中村屋を創業し、亡命中のインド独立運動家ラス・ビハリ・ボースをかくまった。",
+  "photo": "./photos/g10.jpg",
+  "source": {
+   "file": "Sōma Aizō.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:S%C5%8Dma_Aiz%C5%8D.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "g11",
+  "type": "good",
+  "name": "ジョージ・ミュラー",
+  "nameEn": "George Müller",
+  "birth": 1805,
+  "death": 1898,
+  "episode": "寄付だけでブリストルに孤児院を開き、生涯で約1万人の孤児を育てた。",
+  "photo": "./photos/g11.jpg",
+  "source": {
+   "file": "George Muller.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:George_Muller.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": ""
+  }
+ },
+ {
+  "id": "g12",
+  "type": "good",
+  "name": "イレーナ・センドラー",
+  "nameEn": "Irena Sendler",
+  "birth": 1910,
+  "death": 2008,
+  "episode": "ナチス占領下のワルシャワで、ゲットーからユダヤ人の子ども約2,500人を救い出した。",
+  "photo": "./photos/g12.jpg",
+  "source": {
+   "file": "Irena Sendlerowa 1942.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Irena_Sendlerowa_1942.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "g13",
+  "type": "good",
+  "name": "何鳳山",
+  "nameEn": "Ho Feng-Shan",
+  "birth": 1901,
+  "death": 1997,
+  "episode": "ウィーンの中国領事として上司の指示に背き、ビザを発給して多くのユダヤ人を逃がした。",
+  "photo": "./photos/g13.jpg",
+  "source": {
+   "file": "Ho Feng-Shan.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Ho_Feng-Shan.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "g14",
+  "type": "good",
+  "name": "ヒルベルト・ボスケス",
+  "nameEn": "Gilberto Bosques",
+  "birth": 1892,
+  "death": 1995,
+  "episode": "ナチス占領下のフランスでメキシコ領事を務め、ユダヤ人やスペインからの亡命者を救った。",
+  "photo": "./photos/g14.jpg",
+  "source": {
+   "file": "Gilberto Bosques.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Gilberto_Bosques.jpg",
+   "license": "CC BY-SA 2.5 mx",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/mx/deed.en",
+   "artist": "UNAM"
+  }
+ },
+ {
+  "id": "g15",
+  "type": "good",
+  "name": "ヤン・ジャビンスキ",
+  "nameEn": "Jan Żabiński",
+  "birth": 1897,
+  "death": 1974,
+  "episode": "妻とともにワルシャワ動物園にユダヤ人をかくまい、ナチスの迫害から救い出した。",
+  "photo": "./photos/g15.jpg",
+  "source": {
+   "file": "Jan Żabiński 1-N-693.jpeg",
+   "url": "https://commons.wikimedia.org/wiki/File:Jan_%C5%BBabi%C5%84ski_1-N-693.jpeg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Skowrońska H."
+  }
+ },
+ {
+  "id": "g16",
+  "type": "good",
+  "name": "ジョセフ・ゴールドバーガー",
+  "nameEn": "Joseph Goldberger",
+  "birth": 1874,
+  "death": 1929,
+  "episode": "ペラグラの原因が栄養不足だと突き止め、貧困と病気の関係を社会に訴えた医師。",
+  "photo": "./photos/g16.jpg",
+  "source": {
+   "file": "Joseph Goldberger 01.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Joseph_Goldberger_01.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": ""
+  }
+ },
+ {
+  "id": "g17",
+  "type": "good",
+  "name": "アリス・ハミルトン",
+  "nameEn": "Alice Hamilton",
+  "birth": 1869,
+  "death": 1970,
+  "episode": "工場で働く人々の鉛中毒などを調べ、労働環境の改善と職業病の予防に道を開いた。",
+  "photo": "./photos/g17.jpg",
+  "source": {
+   "file": "Alice Hamilton.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Alice_Hamilton.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Original uploader was PDH at Smithsonian Institution and en.wikipedia"
+  }
+ },
+ {
+  "id": "g18",
+  "type": "good",
+  "name": "ヴァージニア・アプガー",
+  "nameEn": "Virginia Apgar",
+  "birth": 1909,
+  "death": 1974,
+  "episode": "生まれたばかりの赤ちゃんの健康状態を確かめる「アプガースコア」を考案し、乳児の死亡率低下に貢献した。",
+  "photo": "./photos/g18.jpg",
+  "source": {
+   "file": "Virginia-Apgar-July-6-1959.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Virginia-Apgar-July-6-1959.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "March of Dimes"
+  }
+ },
+ {
+  "id": "g19",
+  "type": "good",
+  "name": "エグランティン・ジェップ",
+  "nameEn": "Eglantyne Jebb",
+  "birth": 1876,
+  "death": 1928,
+  "episode": "セーブ・ザ・チルドレンを創設し、子どもの権利宣言の草案を書いた。",
+  "photo": "./photos/g19.jpg",
+  "source": {
+   "file": "Eglantyne Jebb.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Eglantyne_Jebb.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "g20",
+  "type": "good",
+  "name": "ハッティ・M・ストロング",
+  "nameEn": "Hattie M. Strong",
+  "birth": 1864,
+  "death": 1950,
+  "episode": "世界各地に病院や学校、福祉施設を支援した慈善家。学生への奨学金制度も設けた。",
+  "photo": "./photos/g20.jpg",
+  "source": {
+   "file": "Hattie Marie Strong (1864-1950).png",
+   "url": "https://commons.wikimedia.org/wiki/File:Hattie_Marie_Strong_(1864-1950).png",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "unknown photographer, book editor was Winfield Scott Downs (1895-1958)"
+  }
+ },
+ {
+  "id": "g21",
+  "type": "good",
+  "name": "ヘレナ・マクミラン",
+  "nameEn": "M. Helena McMillan",
+  "birth": 1869,
+  "death": 1970,
+  "episode": "シカゴで看護学校を創設して35年間率い、イリノイ州初の看護師法の成立に力を尽くした。",
+  "photo": "./photos/g21.jpg",
+  "source": {
+   "file": "M. Helena McMillan.tif",
+   "url": "https://commons.wikimedia.org/wiki/File:M._Helena_McMillan.tif",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "g22",
+  "type": "good",
+  "name": "マリオン・プリチャード",
+  "nameEn": "Marion Pritchard",
+  "birth": 1920,
+  "death": 2016,
+  "episode": "ナチス占領下のオランダで、子どもを中心に約150人のユダヤ人をかくまい救い出した。",
+  "photo": "./photos/g22.jpg",
+  "source": {
+   "file": "Marion Prichard.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Marion_Prichard.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "artist": "Atyclblove"
+  }
+ },
+ {
+  "id": "g23",
+  "type": "good",
+  "name": "コンスタンティ・ロキッキ",
+  "nameEn": "Konstanty Rokicki",
+  "birth": 1899,
+  "death": 1958,
+  "episode": "ベルンのポーランド領事館で、ユダヤ人救出のためのラテンアメリカ諸国の旅券づくりに携わった。",
+  "photo": "./photos/g23.jpg",
+  "source": {
+   "file": "Konstanty Rokicki 1.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Konstanty_Rokicki_1.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "unknown-anonymous"
+  }
+ },
+ {
+  "id": "g24",
+  "type": "good",
+  "name": "ユリアン・グロベルヌィ",
+  "nameEn": "Julian Grobelny",
+  "birth": 1893,
+  "death": 1944,
+  "episode": "ユダヤ人救援組織「ジェゴタ」の議長を務め、重い病を抱えながらユダヤ人の救出に尽くした。",
+  "photo": "./photos/g24.jpg",
+  "source": {
+   "file": "Julian Grobelny.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:Julian_Grobelny.JPG",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "g25",
+  "type": "good",
+  "name": "ユゼフ・ズヴォナシュ",
+  "nameEn": "Józef Zwonarz",
+  "birth": 1899,
+  "death": 1984,
+  "episode": "死刑の危険を冒してユダヤ人4人をかくまい、ナチスの迫害から救い出した。",
+  "photo": "./photos/g25.jpg",
+  "source": {
+   "file": "Józef Zwonarz.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:J%C3%B3zef_Zwonarz.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "unknown; given by Romuald Zwonarz"
+  }
+ },
+ {
+  "id": "g26",
+  "type": "good",
+  "name": "ヤドヴィガ・ドゥジェツ",
+  "nameEn": "Jadwiga Dudziec",
+  "birth": 1912,
+  "death": 1944,
+  "episode": "ポーランドの教育者・抵抗運動の一員としてユダヤ人の救出に関わり、1944年に亡くなった。",
+  "photo": "./photos/g26.jpg",
+  "source": {
+   "file": "Jadwiga-dudziec-sprawiedliwi-polin-004.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Jadwiga-dudziec-sprawiedliwi-polin-004.png",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "g27",
+  "type": "good",
+  "name": "フェルディナント・アルチンスキ",
+  "nameEn": "Ferdynand Arczyński",
+  "birth": 1900,
+  "death": 1979,
+  "episode": "ユダヤ人救援組織「ジェゴタ」の創設メンバーとして、迫害されたユダヤ人への支援に携わった。",
+  "photo": "./photos/g27.jpg",
+  "source": {
+   "file": "Ferdynand Marek Arczyński.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferdynand_Marek_Arczy%C5%84ski.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Ze zbiorów Aleksandra Mazura"
+  }
+ },
+ {
+  "id": "g28",
+  "type": "good",
+  "name": "ジーン・マーティン・ピンダー",
+  "nameEn": "Jean Martin Pinder",
+  "birth": 1916,
+  "death": 2014,
+  "episode": "看護師・公衆衛生の専門家として、1960〜70年代にアフリカで医療支援にあたった。",
+  "photo": "./photos/g28.jpg",
+  "source": {
+   "file": "JeanMMartinPinder1947.png",
+   "url": "https://commons.wikimedia.org/wiki/File:JeanMMartinPinder1947.png",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "No photographer credited"
+  }
+ },
+ {
+  "id": "g29",
+  "type": "good",
+  "name": "アンヌ・ボーマノワール",
+  "nameEn": "Anne Beaumanoir",
+  "birth": 1923,
+  "death": 2022,
+  "episode": "第二次大戦中、両親とともにユダヤ人の子どもたちをかくまい救い出した。",
+  "photo": "./photos/g29.jpg",
+  "source": {
+   "file": "Anne Beaumanoir c1940.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Anne_Beaumanoir_c1940.png",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "AnonymousUnknown author, no author disclosure"
+  }
+ },
+ {
+  "id": "g30",
+  "type": "good",
+  "name": "ドロシア・ディックス",
+  "nameEn": "Dorothea Dix",
+  "birth": 1802,
+  "death": 1887,
+  "episode": "精神を病む貧しい人々の劣悪な扱いを調査して訴え、各地に病院の設立を実現させた。",
+  "photo": "./photos/g30.jpg",
+  "source": {
+   "file": "Dix-Dorothea-LOC.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Dix-Dorothea-LOC.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": ""
+  }
+ },
+ {
+  "id": "e01",
+  "type": "evil",
+  "name": "フェルディナンド・デマラ",
+  "nameEn": "Ferdinand Waldo Demara",
+  "birth": 1921,
+  "death": 1982,
+  "episode": "他人になりすます名人で、医師や大学教員、刑務所の看守などに化けて暮らした詐欺師。",
+  "photo": "./photos/e01.jpg",
+  "source": {
+   "file": "Ferdinand Waldo Demara in 1951 Navy photo.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferdinand_Waldo_Demara_in_1951_Navy_photo.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "e02",
+  "type": "evil",
+  "name": "リンダ・ハザード",
+  "nameEn": "Linda Hazzard",
+  "birth": 1867,
+  "death": 1938,
+  "episode": "「絶食療法」を売りにした医師で、患者を飢えさせて少なくとも十数人を死なせたとされる。",
+  "photo": "./photos/e02.jpg",
+  "source": {
+   "file": "Linda Burfield Hazzard, FS, DO.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Linda_Burfield_Hazzard,_FS,_DO.png",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "not stated"
+  }
+ },
+ {
+  "id": "e03",
+  "type": "evil",
+  "name": "ネヴィル・ヒース",
+  "nameEn": "Neville Heath",
+  "birth": 1917,
+  "death": 1946,
+  "episode": "1946年に若い女性2人を殺害し、ロンドンで処刑された。",
+  "photo": "./photos/e03.jpg",
+  "source": {
+   "file": "NevilleHeath.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:NevilleHeath.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Metropolitan Police"
+  }
+ },
+ {
+  "id": "e04",
+  "type": "evil",
+  "name": "ジェーン・トッパン",
+  "nameEn": "Jane Toppan",
+  "birth": 1854,
+  "death": 1938,
+  "episode": "看護師として働きながら患者らに毒を盛り、31人を殺したと自供した。",
+  "photo": "./photos/e04.jpg",
+  "source": {
+   "file": "Jane Toppan.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Jane_Toppan.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "e05",
+  "type": "evil",
+  "name": "マーサ・レンデル",
+  "nameEn": "Martha Rendell",
+  "birth": 1871,
+  "death": 1909,
+  "episode": "夫の連れ子を塩酸で痛めつけ殺害した罪で、西オーストラリア州で最後に絞首刑になった女性。",
+  "photo": "./photos/e05.jpg",
+  "source": {
+   "file": "MarthaRendellfrompaper.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:MarthaRendellfrompaper.JPG",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": ""
+  }
+ },
+ {
+  "id": "e06",
+  "type": "evil",
+  "name": "ジャン＝ピエール・ヴァキエ",
+  "nameEn": "Jean-Pierre Vaquier",
+  "birth": 1879,
+  "death": 1924,
+  "episode": "愛人の夫にストリキニーネを盛って殺害し、イギリスで処刑された。",
+  "photo": "./photos/e06.jpg",
+  "source": {
+   "file": "Jean-Pierre Vaquier.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Jean-Pierre_Vaquier.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Given as \"Topical Press Agency\""
+  }
+ },
+ {
+  "id": "e07",
+  "type": "evil",
+  "name": "アデーレ・シュピツェダー",
+  "nameEn": "Adele Spitzeder",
+  "birth": 1832,
+  "death": 1895,
+  "episode": "高い利息を約束して庶民から大金を集める詐欺銀行を営み、破産して有罪となった。",
+  "photo": "./photos/e07.jpg",
+  "source": {
+   "file": "Adele Spitzeder - Die Gartenlaube.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Adele_Spitzeder_-_Die_Gartenlaube.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "various"
+  }
+ },
+ {
+  "id": "e08",
+  "type": "evil",
+  "name": "エイミー・ボック",
+  "nameEn": "Amy Bock",
+  "birth": 1859,
+  "death": 1943,
+  "episode": "男性に変装して結婚詐欺を働くなど、ニュージーランドで詐欺を重ねた。",
+  "photo": "./photos/e08.jpg",
+  "source": {
+   "file": "Amy Bock, confidence trickster.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Amy_Bock,_confidence_trickster.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "The original uploader was Andrew Levine at English Wikipedia."
+  }
+ },
+ {
+  "id": "e09",
+  "type": "evil",
+  "name": "ジョージア・タン",
+  "nameEn": "Georgia Tann",
+  "birth": 1891,
+  "death": 1950,
+  "episode": "養子あっせん施設を隠れみのに、貧しい家庭などから子どもを奪い、金持ちに売り渡した。",
+  "photo": "./photos/e09.jpg",
+  "source": {
+   "file": "Georgia Tann.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Georgia_Tann.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Commercial Appeal"
+  }
+ },
+ {
+  "id": "e10",
+  "type": "evil",
+  "name": "アーサー・ホイーラー",
+  "nameEn": "Sir Arthur Wheeler, 1st Baronet",
+  "birth": 1860,
+  "death": 1943,
+  "episode": "英国の株式仲買人で、1931年に詐欺罪で禁錮刑となった。",
+  "photo": "./photos/e10.jpg",
+  "source": {
+   "file": "Arthur Wheeler, 1st Bart, in 1925.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Arthur_Wheeler,_1st_Bart,_in_1925.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Bassano Ltd"
+  }
+ },
+ {
+  "id": "e11",
+  "type": "evil",
+  "name": "ウィリアム・ジョハンセン",
+  "nameEn": "William Johansen",
+  "birth": 1905,
+  "death": 1941,
+  "episode": "最初の妻を含む女性3人を殺害した連続殺人者で、ガス室で処刑された。",
+  "photo": "./photos/e11.jpg",
+  "source": {
+   "file": "William Johansen.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:William_Johansen.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown"
+  }
+ },
+ {
+  "id": "e12",
+  "type": "evil",
+  "name": "フレデリック・チャールズ・ウッド",
+  "nameEn": "Frederick Charles Wood",
+  "birth": 1911,
+  "death": 1963,
+  "episode": "14歳のときから5人を殺害した連続殺人者で、死刑となった。",
+  "photo": "./photos/e12.jpg",
+  "source": {
+   "file": "FrederickCharlesWood.png",
+   "url": "https://commons.wikimedia.org/wiki/File:FrederickCharlesWood.png",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "New York Department of Correctional Services"
+  }
+ },
+ {
+  "id": "e13",
+  "type": "evil",
+  "name": "ソーニャ（黄金の手）",
+  "nameEn": "Sonya Golden Hand",
+  "birth": 1846,
+  "death": 1902,
+  "episode": "ロシア帝国で名を馳せた女詐欺師で、巧みな手口で盗みを重ね、流刑となった。",
+  "photo": "./photos/e13.jpg",
+  "source": {
+   "file": "SophiaBlyuvshtein1.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:SophiaBlyuvshtein1.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "AnonymousUnknown author"
+  }
+ },
+ {
+  "id": "e14",
+  "type": "evil",
+  "name": "スティーブン・D・リチャーズ",
+  "nameEn": "Stephen D. Richards",
+  "birth": 1856,
+  "death": 1879,
+  "episode": "ネブラスカなどで9〜12人を殺害したとされる連続殺人者で、絞首刑となった。",
+  "photo": "./photos/e14.jpg",
+  "source": {
+   "file": "Stephen D. Richards, portrait photograph (c. 1870s).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Stephen_D._Richards,_portrait_photograph_(c._1870s).jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Attributed to Joe Wheeler"
+  }
+ },
+ {
+  "id": "e15",
+  "type": "evil",
+  "name": "ジョン・ヘイグ",
+  "nameEn": "John George Haigh",
+  "birth": 1909,
+  "death": 1949,
+  "episode": "被害者を殺害して酸で遺体を溶かした「酸風呂殺人鬼」で、処刑された。",
+  "photo": "./photos/e15.jpg",
+  "source": {
+   "file": "John George Haigh (3x4 cropped).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:John_George_Haigh_(3x4_cropped).jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Sussex Constabulary"
+  }
+ },
+ {
+  "id": "e16",
+  "type": "evil",
+  "name": "ホーリー・クリッペン",
+  "nameEn": "Hawley Harvey Crippen",
+  "birth": 1862,
+  "death": 1910,
+  "episode": "妻を殺害して遺体を隠し、愛人とともに船で逃亡しようとして逮捕され、処刑された。",
+  "photo": "./photos/e16.jpg",
+  "source": {
+   "file": "Dr crippen.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Dr_crippen.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Threedots dead at en.wikipedia"
+  }
+ },
+ {
+  "id": "e17",
+  "type": "evil",
+  "name": "ウィリー・サットン",
+  "nameEn": "Willie Sutton",
+  "birth": 1901,
+  "death": 1980,
+  "episode": "変装の名人として知られた銀行強盗で、数十の銀行を襲い、脱獄も繰り返した。",
+  "photo": "./photos/e17.jpg",
+  "source": {
+   "file": "Willie Sutton.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Willie_Sutton.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": ""
+  }
+ },
+ {
+  "id": "e18",
+  "type": "evil",
+  "name": "キャシー・チャドウィック",
+  "nameEn": "Cassie Chadwick",
+  "birth": 1857,
+  "death": 1907,
+  "episode": "大富豪カーネギーの隠し子だと偽って銀行から巨額の融資をだまし取った詐欺師。",
+  "photo": "./photos/e18.jpg",
+  "source": {
+   "file": "Chadwick-elizabeth-bigley-1904.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Chadwick-elizabeth-bigley-1904.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown photographer"
+  }
+ },
+ {
+  "id": "e19",
+  "type": "evil",
+  "name": "ルイーザ・コリンズ",
+  "nameEn": "Louisa Collins",
+  "birth": 1847,
+  "death": 1889,
+  "episode": "2人の夫が相次いでヒ素中毒で亡くなり、殺人罪で有罪となって処刑された。",
+  "photo": "./photos/e19.jpg",
+  "source": {
+   "file": "Louisa Collins hanged 22Jan1889.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Louisa_Collins_hanged_22Jan1889.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown photographer"
+  }
+ },
+ {
+  "id": "e20",
+  "type": "evil",
+  "name": "ウィリアム・エグリントン",
+  "nameEn": "William Eglinton",
+  "birth": 1857,
+  "death": 1933,
+  "episode": "霊媒師として心霊現象を起こすと称したが、いかさまだと暴かれた。",
+  "photo": "./photos/e20.jpg",
+  "source": {
+   "file": "William Eglinton.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:William_Eglinton.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "John Stephen Farmer"
+  }
+ },
+ {
+  "id": "e21",
+  "type": "evil",
+  "name": "ガストン・ミーンズ",
+  "nameEn": "Gaston Means",
+  "birth": 1879,
+  "death": 1938,
+  "episode": "私立探偵から詐欺師・偽造者となり、リンドバーグ誘拐事件に便乗した詐欺でも有罪となった。",
+  "photo": "./photos/e21.jpg",
+  "source": {
+   "file": "Gaston B. Means NPC.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Gaston_B._Means_NPC.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "e22",
+  "type": "evil",
+  "name": "スティーヴン・ホッフェンバーグ",
+  "nameEn": "Steven Hoffenberg",
+  "birth": 1945,
+  "death": 2022,
+  "episode": "債権回収会社を舞台に巨額のポンジ・スキームを働き、懲役20年の判決を受けた。",
+  "photo": "./photos/e22.jpg",
+  "source": {
+   "file": "Steven Hoffenberg 1962.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Steven_Hoffenberg_1962.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "New Utrecht High School"
+  }
+ },
+ {
+  "id": "e23",
+  "type": "evil",
+  "name": "ティノ・デ・アンジェリス",
+  "nameEn": "Tino De Angelis",
+  "birth": 1915,
+  "death": 2009,
+  "episode": "食用油のタンクに水を詰めて在庫をごまかし、51の銀行から1億8千万ドル超をだまし取った。",
+  "photo": "./photos/e23.jpg",
+  "source": {
+   "file": "Anthony \"Tino\" De Angelis.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Anthony_%22Tino%22_De_Angelis.png",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "e24",
+  "type": "evil",
+  "name": "アーサー・C・プロバート",
+  "nameEn": "A. C. Probert",
+  "birth": 1862,
+  "death": 1918,
+  "episode": "アメリカ各地の町で銀行を設立しては資金を持ち逃げする詐欺を繰り返した。",
+  "photo": "./photos/e24.jpg",
+  "source": {
+   "file": "A.C. Probert.png",
+   "url": "https://commons.wikimedia.org/wiki/File:A.C._Probert.png",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "e25",
+  "type": "evil",
+  "name": "アンソニー・ブランカート",
+  "nameEn": "Anthony Brancato",
+  "birth": 1914,
+  "death": 1951,
+  "episode": "複数のマフィア組織に雇われて暗躍した殺し屋。",
+  "photo": "./photos/e25.jpg",
+  "source": {
+   "file": "Anthony Brancato.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Anthony_Brancato.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Federal Bureau of Investigation"
+  }
+ },
+ {
+  "id": "e26",
+  "type": "evil",
+  "name": "ブラッキー・トンプソン",
+  "nameEn": "Blackie Thompson",
+  "birth": 1893,
+  "death": 1934,
+  "episode": "オクラホマやテキサスで強盗や殺人を重ねた無法者。",
+  "photo": "./photos/e26.jpg",
+  "source": {
+   "file": "Blackie Thompson.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Blackie_Thompson.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "e27",
+  "type": "evil",
+  "name": "バグジー・モラン",
+  "nameEn": "Bugs Moran",
+  "birth": 1893,
+  "death": 1957,
+  "episode": "禁酒法時代のシカゴで暗躍したギャングのボス。",
+  "photo": "./photos/e27.jpg",
+  "source": {
+   "file": "George 'Bugs' Moran.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:George_%27Bugs%27_Moran.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Unknown authorUnknown author"
+  }
+ },
+ {
+  "id": "e28",
+  "type": "evil",
+  "name": "ジョージ・アポ",
+  "nameEn": "George Appo",
+  "birth": 1856,
+  "death": 1930,
+  "episode": "ニューヨークで暗躍したすり・詐欺師。",
+  "photo": "./photos/e28.jpg",
+  "source": {
+   "file": "George Appo.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:George_Appo.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "Louis J. Beck (1867-1917)"
+  }
+ },
+ {
+  "id": "e29",
+  "type": "evil",
+  "name": "ニッキー・アーンスタイン",
+  "nameEn": "Nicky Arnstein",
+  "birth": 1879,
+  "death": 1965,
+  "episode": "多くの偽名を使い分けたプロの賭博師・詐欺師で、証券盗難事件で有罪となった。",
+  "photo": "./photos/e29.jpg",
+  "source": {
+   "file": "Nicky Arnstein 1920.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Nicky_Arnstein_1920.jpg",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "National Photo Company"
+  }
+ },
+ {
+  "id": "e30",
+  "type": "evil",
+  "name": "セントルイス・エステス",
+  "nameEn": "St. Louis Estes",
+  "birth": 1876,
+  "death": 1951,
+  "episode": "いかさま的な治療や事業で詐欺罪に問われた、自称医師。",
+  "photo": "./photos/e30.jpg",
+  "source": {
+   "file": "St. Louis Estes.png",
+   "url": "https://commons.wikimedia.org/wiki/File:St._Louis_Estes.png",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "St. Louis Estes"
+  }
+ }
+]

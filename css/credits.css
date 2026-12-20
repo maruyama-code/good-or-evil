@@ -1,0 +1,18 @@
+.top{grid-template-columns:1fr auto}
+.bear{grid-column:2}
+.credits{padding-bottom:32px}
+.c-title{margin:10px 0 8px;font-size:22px;font-weight:900;letter-spacing:.06em}
+.c-lead{margin:0 0 8px;font-size:12.5px;line-height:1.8;color:#333}
+.c-group{margin:26px 0 6px;padding-bottom:6px;border-bottom:1.5px solid var(--line);font-size:14px;font-weight:700;letter-spacing:.14em}
+.c-list{list-style:none;margin:0;padding:0}
+.c-list li{display:grid;grid-template-columns:48px 1fr;column-gap:12px;padding:9px 0;border-bottom:1px solid #d9d9d9}
+.c-list img{width:48px;height:60px;object-fit:cover;border:1px solid var(--line)}
+.c-list p{margin:0}
+.c-name{font-size:14px;font-weight:700}
+.c-name span{margin-left:8px;font-size:11px;font-weight:500;color:var(--sub);letter-spacing:.06em}
+.c-file{font-size:12px;line-height:1.6;word-break:break-all}
+.c-file a{color:var(--ink);text-underline-offset:2px}
+.c-lic{font-size:11px;color:var(--sub);line-height:1.6}
+.c-lic a{color:var(--sub)}
+.c-back{margin:28px 0 0;text-align:center}
+.c-back a{font-size:13px;color:var(--ink);letter-spacing:.08em}
